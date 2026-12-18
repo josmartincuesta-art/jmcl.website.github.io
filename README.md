@@ -2,8 +2,4 @@
 Portafolio de jmcl.website - Desarrollo Web y Diseño UX.
 Programada en HTML5, CSS3, JavaScript.
 Mapa Web - 
-Instrucciones clonar y ejecutar localmente.
-Licencia MIT.
-email contactar josmartin.cuesta@gmail.com 
-desarrollo web, diseño UX, portafolio.
 
